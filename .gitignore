@@ -1,0 +1,50 @@
+# Environment Variables
+
+.env
+
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+
+venv/
+.venv/
+env/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# Cursor
+
+.cursor/
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+# Private Dataset
+
+data/
+
+# Generated Reports
+
+company_report.md
+company_report.html
+StudyBuddy_Lesson.pdf
+
+# Logs
+
+*.log
+
+# OS Files
+
+.DS_Store
+Thumbs.db
